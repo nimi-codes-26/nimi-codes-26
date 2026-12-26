@@ -28,7 +28,7 @@
 
 ## ABOUT
 
-Computer Science undergraduate at Bennett University interested in software engineering, full stack development and building practical technology products.
+Computer Science undergraduate at Bennett University interested in software engineering, full stack development, design UI/UX and building practical technology products.
 
 Focused on problem solving, backend systems, application development and exploring applied AI/ML.
 
