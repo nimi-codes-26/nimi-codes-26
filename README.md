@@ -182,9 +182,10 @@ Expected Graduation: 2029
 
 - Data Structures and Algorithms in C++
 - UI/UX Design
-- Prompt Engineering
+- Gen AI & Prompt Engineering 
 - Python Fundamentals – Infosys Springboard
 - Deloitte Technology Job Simulation
+-Publishe Author Certificate
 
 ---
 
