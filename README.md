@@ -1,39 +1,39 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:292319,100:947747&height=210&section=header&text=NIMISHA%20SONARE&fontSize=43&fontColor=E5D2A3&fontAlignY=37&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%2FML%20%7C%20FULL%20STACK%20DEVELOPMENT&descSize=13&descAlignY=58&animation=fadeIn" width="100%" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:100D0D,35:291719,70:51272C,100:753D42&height=210&section=header&text=NIMISHA%20SONARE&fontSize=43&fontColor=F1E7E3&fontAlignY=37&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%2FML%20%7C%20FULL%20STACK%20DEVELOPMENT&descSize=13&descAlignY=58&animation=fadeIn" width="100%" alt="Header"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=C9AD76&center=true&vCenter=true&width=650&lines=Computer+Science+Undergraduate;Software+Development+%7C+AI%2FML;Building+Intelligent+Software+Systems;Turning+Ideas+Into+Engineering+Solutions" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=D49A9E&center=true&vCenter=true&width=650&lines=Computer+Science+Undergraduate;Software+Development+%7C+AI%2FML;Building+Intelligent+Software+Systems;Turning+Ideas+Into+Engineering+Solutions" alt="Typing SVG"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/B.Tech-Computer%20Science-C5A46D?style=flat-square&logo=bookstack&logoColor=black"/>
-<img src="https://img.shields.io/badge/Bennett%20University-2029-292319?style=flat-square&logo=google-scholar&logoColor=E5D2A3"/>
-<img src="https://img.shields.io/badge/Domain-Software%20Engineering-292319?style=flat-square&logo=code&logoColor=E5D2A3"/>
-<img src="https://img.shields.io/badge/Location-India-292319?style=flat-square&logo=googlemaps&logoColor=E5D2A3"/>
+<img src="https://img.shields.io/badge/B.Tech-Computer%20Science-6B3B40?style=flat-square&logo=bookstack&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bennett%20University-2029-302020?style=flat-square&logo=google-scholar&logoColor=E6C9C8"/>
+<img src="https://img.shields.io/badge/Domain-Software%20Engineering-302020?style=flat-square&logo=code&logoColor=E6C9C8"/>
+<img src="https://img.shields.io/badge/Location-India-302020?style=flat-square&logo=googlemaps&logoColor=E6C9C8"/>
 
 <br/><br/>
 
 <a href="https://nimi-codes-26.github.io">
-<img src="https://img.shields.io/badge/PORTFOLIO-C5A46D?style=for-the-badge&logo=vercel&logoColor=black"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-793F46?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://linkedin.com/in/nimisha-sonare">
-<img src="https://img.shields.io/badge/LINKEDIN-292319?style=for-the-badge&logo=linkedin&logoColor=E5D2A3"/>
+<img src="https://img.shields.io/badge/LINKEDIN-302020?style=for-the-badge&logo=linkedin&logoColor=E6C9C8"/>
 </a>
 <a href="mailto:nimishasonare@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-292319?style=for-the-badge&logo=gmail&logoColor=E5D2A3"/>
+<img src="https://img.shields.io/badge/EMAIL-302020?style=for-the-badge&logo=gmail&logoColor=E6C9C8"/>
 </a>
 <a href="https://github.com/nimi-codes-26">
-<img src="https://img.shields.io/badge/GITHUB-292319?style=for-the-badge&logo=github&logoColor=E5D2A3"/>
+<img src="https://img.shields.io/badge/GITHUB-302020?style=for-the-badge&logo=github&logoColor=E6C9C8"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=nimi-codes-26&label=PROFILE%20VIEWS&color=947747&style=flat-square"/>
-<img src="https://img.shields.io/github/followers/nimi-codes-26?label=FOLLOWERS&style=flat-square&color=947747"/>
-<img src="https://img.shields.io/github/stars/nimi-codes-26?label=STARS&style=flat-square&color=947747"/>
+<img src="https://komarev.com/ghpvc/?username=nimi-codes-26&label=PROFILE%20VIEWS&color=793F46&style=flat-square"/>
+<img src="https://img.shields.io/github/followers/nimi-codes-26?label=FOLLOWERS&style=flat-square&color=793F46"/>
+<img src="https://img.shields.io/github/stars/nimi-codes-26?label=STARS&style=flat-square&color=793F46"/>
 
 </div>
 
@@ -54,37 +54,37 @@ Computer Science undergraduate at **Bennett University**, focused on Software En
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=cpp,python,js,ts&theme=dark" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=cpp,python,js,ts&theme=dark" alt="Programming Languages"/>
 </p>
 
 ### Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,reactnative,html,css,tailwind,vite&theme=dark" alt="Frontend"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&theme=dark" alt="Frontend Technologies"/>
 </p>
 
 ### Backend & Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,firebase,mongodb,mysql,postgres&theme=dark" alt="Backend"/>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,firebase,mongodb,mysql,postgres&theme=dark" alt="Backend Technologies"/>
 </p>
 
-### Cloud, DevOps & Tools
+### Cloud, DevOps & Tooling
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,vscode,figma&theme=dark" alt="Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,vscode,figma&theme=dark" alt="Developer Tools"/>
 </p>
 
 ### Additional Technologies
 
 <p>
-<img src="https://img.shields.io/badge/Scikit--learn-ML-947747?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-Data%20Analysis-947747?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-947747?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini-Generative%20AI-947747?style=flat-square&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST%20APIs-Integration-947747?style=flat-square"/>
-<img src="https://img.shields.io/badge/Pytest-Testing-947747?style=flat-square&logo=pytest&logoColor=white"/>
-<img src="https://img.shields.io/badge/Chrome%20Extensions-Browser%20Engineering-947747?style=flat-square&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--learn-ML-713B43?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-Data%20Analysis-713B43?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-713B43?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini-Generative%20AI-713B43?style=flat-square&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST%20APIs-Integration-713B43?style=flat-square"/>
+<img src="https://img.shields.io/badge/Pytest-Testing-713B43?style=flat-square&logo=pytest&logoColor=white"/>
+<img src="https://img.shields.io/badge/Chrome%20Extensions-Browser%20Engineering-713B43?style=flat-square&logo=googlechrome&logoColor=white"/>
 </p>
 
 ---
@@ -129,7 +129,7 @@ Five engineering projects across machine learning, backend systems, full stack d
 - Processed a 100,000-record dataset containing 26 features.
 - Selected seven relevant attributes for student profiling.
 - Applied K-Means clustering to identify four student categories.
-- Implemented Random Forest classification for student categorisation.
+- Implemented Random Forest classification for new student profiles.
 - Benchmarked four additional machine learning models.
 - Integrated the ML pipeline with FastAPI and React.
 - Developed a platform for skill gap analysis and placement support.
@@ -191,7 +191,7 @@ Five engineering projects across machine learning, backend systems, full stack d
 </details>
 
 <details>
-<summary><b>04. Privacy-Aware Perception Agent | Intelligent Privacy System</b></summary>
+<summary><b>04. Privacy-Aware Perception Agent | Browser Privacy System</b></summary>
 
 <br/>
 
@@ -217,16 +217,16 @@ Five engineering projects across machine learning, backend systems, full stack d
 </details>
 
 <details>
-<summary><b>05. AdiShakti | AI-Powered Women's Safety & SOS Alert System</b></summary>
+<summary><b>05. AdiShakti | Women's Safety & SOS Alert Application</b></summary>
 
 <br/>
 
-**An independently designed and developed mobile application combining emergency assistance, contextual risk assessment and real-time location sharing.**
+**A mobile application combining emergency assistance, contextual risk assessment and real-time location sharing.**
 
 | Attribute | Details |
 |:---|:---|
 | Stack | React Native, JavaScript, Firebase, Google Maps API, Gemini API |
-| Scale | Independently designed and developed mobile application |
+| Scale | Independently developed mobile application |
 | Performance | Integrated SOS and location sharing |
 | Security | Firebase Authentication and Cloud Firestore |
 | Impact | AI-assisted contextual risk assessment and emergency support |
@@ -234,7 +234,7 @@ Five engineering projects across machine learning, backend systems, full stack d
 
 **Engineering Contributions**
 
-- Independently designed and developed the complete application.
+- Designed and developed the mobile application independently.
 - Implemented emergency SOS functionality and real-time location sharing.
 - Integrated Google Maps API for location and route-related features.
 - Integrated Gemini API for contextual risk assessment.
@@ -245,9 +245,9 @@ Five engineering projects across machine learning, backend systems, full stack d
 
 ---
 
-## EXPERIENCE
+## PROFESSIONAL EXPERIENCE
 
-### Google Student Ambassador | Google
+### Google Student Ambassador 2026 | Google
 
 **April 2026 to December 2026**
 
@@ -267,6 +267,15 @@ Five engineering projects across machine learning, backend systems, full stack d
 
 `Design Leadership` `Brand Identity` `Creative Direction`
 
+### Designer | ChildrenWhoCode
+
+**November 2026 to Present**
+
+- Develop brand assets and structured visual documentation.
+- Contribute to educational product design and communication.
+
+`Graphic Design` `Visual Communication` `Branding`
+
 ### Associate Lead, Design | Dean Career Cloud, Bennett University
 
 **June 2026 to Present**
@@ -275,15 +284,6 @@ Five engineering projects across machine learning, backend systems, full stack d
 - Contribute to visual communication and design execution.
 
 `Leadership` `Design Management` `Team Coordination`
-
-### Designer | ChildrenWhoCode
-
-**November 2026 to Present**
-
-- Develop brand assets and visual documentation.
-- Contribute to educational product design and communication.
-
-`Graphic Design` `Visual Communication` `Branding`
 
 ### Coordinator Head (North) | Hacknfinity
 
@@ -303,7 +303,7 @@ Five engineering projects across machine learning, backend systems, full stack d
 
 `Brand Development` `Social Media` `Content Design`
 
-### Core Member | Google Developer Groups & Alan Turing Club
+### Core Member | Google Developer Groups & Alan Turing Club, Bennett University
 
 **August 2025 to May 2026**
 
@@ -313,51 +313,36 @@ Five engineering projects across machine learning, backend systems, full stack d
 
 ---
 
-## ACHIEVEMENTS
-
-<div align="center">
-
-| Recognition | Details |
-|:---|:---|
-| Google Student Ambassador | National Top 10 among 10,000+ ambassadors |
-| Technical Leadership | Head of Design, Código Maestro |
-| Design Leadership | Associate Lead, Dean Career Cloud |
-| Independent Engineering | Independently developed AdiShakti |
-| Published Author | Notion Press |
-
-</div>
-
----
-
-## CERTIFICATIONS
+## CERTIFICATIONS & RECOGNITION
 
 ### Google
 
-<img src="https://img.shields.io/badge/Google%20for%20Developers-Generative%20AI%20%26%20Prompt%20Engineering-947747?style=flat-square&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/GOOGLE%20FOR%20DEVELOPERS-Generative%20AI%20%26%20Prompt%20Engineering-713B43?style=flat-square&logo=google&logoColor=white"/>
 
 - Generative AI & Prompt Engineering | August 2026
+- Google Student Ambassador 2026 | National Top 10 among 10,000+ ambassadors
 
 ### Deloitte
 
-<img src="https://img.shields.io/badge/Deloitte-Technology%20Job%20Simulation-947747?style=flat-square&logo=deloitte&logoColor=white"/>
+<img src="https://img.shields.io/badge/DELOITTE-Technology%20Job%20Simulation-713B43?style=flat-square&logo=deloitte&logoColor=white"/>
 
 - Technology Job Simulation | January 2026
 
 ### Saylor University
 
-<img src="https://img.shields.io/badge/Saylor%20University-Data%20Structures%20%26%20Algorithms-947747?style=flat-square"/>
+<img src="https://img.shields.io/badge/SAYLOR%20UNIVERSITY-Data%20Structures%20%26%20Algorithms-713B43?style=flat-square"/>
 
 - Data Structures & Algorithms with C++ | November 2026
 
 ### SkillUP
 
-<img src="https://img.shields.io/badge/SkillUP-UI%2FUX%20Design-947747?style=flat-square"/>
+<img src="https://img.shields.io/badge/SKILLUP-UI%2FUX%20Design-713B43?style=flat-square"/>
 
 - UI/UX Design | July 2026
 
 ### Notion Press
 
-<img src="https://img.shields.io/badge/Notion%20Press-Published%20Author-947747?style=flat-square"/>
+<img src="https://img.shields.io/badge/NOTION%20PRESS-Published%20Author-713B43?style=flat-square"/>
 
 - Published Author | October 2023
 
@@ -368,22 +353,22 @@ Five engineering projects across machine learning, backend systems, full stack d
 <div align="center">
 
 <a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LEETCODE-713B43?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 <a href="https://www.geeksforgeeks.org/">
-<img src="https://img.shields.io/badge/GEEKSFORGEEKS-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
+<img src="https://img.shields.io/badge/GEEKSFORGEEKS-713B43?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
 </a>
 <a href="https://www.hackerrank.com/">
-<img src="https://img.shields.io/badge/HACKERRANK-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
+<img src="https://img.shields.io/badge/HACKERRANK-713B43?style=for-the-badge&logo=hackerrank&logoColor=white"/>
 </a>
 <a href="https://www.codechef.com/">
-<img src="https://img.shields.io/badge/CODECHEF-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+<img src="https://img.shields.io/badge/CODECHEF-713B43?style=for-the-badge&logo=codechef&logoColor=white"/>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/nimi-codes-26">
-<img src="https://img.shields.io/badge/GITHUB-nimi--codes--26-C5A46D?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/GITHUB-nimi--codes--26-793F46?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -394,13 +379,13 @@ Five engineering projects across machine learning, backend systems, full stack d
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nimi-codes-26&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D6B779&icon_color=C5A46D&text_color=E5E5E5&include_all_commits=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nimi-codes-26&show_icons=true&hide_border=true&bg_color=100D0D&title_color=D49A9E&icon_color=B76D75&text_color=E9DEDA&include_all_commits=true"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=nimi-codes-26&theme=transparent&hide_border=true&background=0D1117&ring=C5A46D&fire=D6B779&currStreakLabel=D6B779&sideLabels=E5E5E5&dates=999999"/>
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=nimi-codes-26&theme=transparent&hide_border=true&background=100D0D&ring=B76D75&fire=D49A9E&currStreakLabel=D49A9E&sideLabels=E9DEDA&dates=9D9290"/>
 
 <br/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nimi-codes-26&layout=compact&hide_border=true&bg_color=0D1117&title_color=D6B779&text_color=E5E5E5&langs_count=8"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nimi-codes-26&layout=compact&hide_border=true&bg_color=100D0D&title_color=D49A9E&text_color=E9DEDA&langs_count=8"/>
 
 </div>
 
@@ -423,7 +408,7 @@ building:
 exploring:
   - Applied AI/ML
   - Software Architecture
-  - Open Source
+  - Open Source Development
 
 open_to:
   - Software Engineering Internships
@@ -437,21 +422,21 @@ open_to:
 
 <div align="center">
 
-**Let's connect and build meaningful technology.**
+### LET'S BUILD SOMETHING MEANINGFUL.
 
 <br/>
 
 <a href="mailto:nimishasonare@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-C5A46D?style=for-the-badge&logo=gmail&logoColor=black"/>
+<img src="https://img.shields.io/badge/EMAIL-713B43?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://linkedin.com/in/nimisha-sonare">
-<img src="https://img.shields.io/badge/LINKEDIN-292319?style=for-the-badge&logo=linkedin&logoColor=E5D2A3"/>
+<img src="https://img.shields.io/badge/LINKEDIN-302020?style=for-the-badge&logo=linkedin&logoColor=E6C9C8"/>
 </a>
 <a href="https://github.com/nimi-codes-26">
-<img src="https://img.shields.io/badge/GITHUB-292319?style=for-the-badge&logo=github&logoColor=E5D2A3"/>
+<img src="https://img.shields.io/badge/GITHUB-302020?style=for-the-badge&logo=github&logoColor=E6C9C8"/>
 </a>
 <a href="https://nimi-codes-26.github.io">
-<img src="https://img.shields.io/badge/PORTFOLIO-292319?style=for-the-badge&logo=vercel&logoColor=E5D2A3"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-302020?style=for-the-badge&logo=vercel&logoColor=E6C9C8"/>
 </a>
 
 <br/><br/>
@@ -460,16 +445,18 @@ open_to:
 
 Computer Science Undergraduate | Bennett University
 
+Greater Noida, India
+
 </div>
 
 ---
 
 <div align="center">
 
-*"Good engineering is measured by the problems it solves and the quality of the solutions it leaves behind."*
+*Continuing with an engineer's logic, a designer's eye, and a developer's curiosity.*
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:947747,50:292319,100:080808&height=120&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:753D42,45:51272C,75:291719,100:100D0D&height=130&section=footer" width="100%" alt="Footer"/>
 
 </div>
