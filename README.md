@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B11,50:29131F,100:512638&height=190&section=header&text=NIMISHA%20SONARE&fontSize=48&fontColor=F2F4F8&fontAlignY=38&desc=COMPUTER%20SCIENCE%20ENGINEERING%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=14&descAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B11,50:29131F,100:512638&height=190&section=header&text=NIMISHA%20SONARE&fontSize=48&fontColor=F2F4F8&fontAlignY=38&desc=COMPUTER%20SCIENCE%20ENGINEERING%20%7C%20SOFTWARE%20DEVELOPMENT%20%7C%20AIML&descSize=14&descAlignY=65&animation=fadeIn" width="100%" />
 
 ### COMPUTER SCIENCE ENGINEERING · SOFTWARE DEVELOPMENT · APPLIED AI/ML · DSA · DESIGN
 
